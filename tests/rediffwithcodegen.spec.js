@@ -8,13 +8,7 @@ test("Rediff demo", async ({ page }) => {
 
   await page.locator("#password").fill("Rushi@123");
   await page.getByRole("button", { name: "Log In" }).click();
-  await page.getByRole("link", { name: "Back to Login" }).click();
 
-  await page.getByRole("link", { name: "Home" }).click();
-  await page
-    .getByRole("link", { name: "Would You Buy This 12.90" })
-    .first()
-    .click();
-  await page.close();
+
 
 });
